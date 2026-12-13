@@ -1,0 +1,195 @@
+
+/* 1. Basic settings */
+:root {
+    --primary: #26734d;
+    --primary-dark: #174d34;
+    --background: #f4f8f5;
+    --surface: #ffffff;
+    --text: #24352b;
+    --muted: #65756a;
+    --border: #dce7df;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* 2. Header and navigation */
+header {
+    background: var(--primary-dark);
+    color: white;
+    padding: 24px 7%;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+/* 3. Main content */
+main {
+    width: min(1100px, 90%);
+    margin: 30px auto;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: var(--primary-dark);
+}
+
+/* 4. Introduction */
+#about {
+    background: var(--surface);
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid var(--primary);
+}
+
+/* 5. Search and filter controls */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+
+input,
+select,
+textarea {
+    background: white;
+    color: var(--text);
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+    outline: 3px solid #e6a23c;
+    outline-offset: 3px;
+}
+
+/* 6. Summary */
+#summary {
+    background: #e3f1e7;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* 7. Record cards */
+#records-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.record-card {
+    background: var(--surface);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.record-card h3 {
+    color: var(--primary);
+    margin-top: 0;
+}
+
+/* 8. Report form */
+#report {
+    background: var(--surface);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+#report form {
+    display: grid;
+    gap: 14px;
+}
+
+#report label {
+    font-weight: bold;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* 9. Footer */
+footer {
+    background: var(--primary-dark);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* 10. Tablet layout */
+@media (min-width: 600px) {
+    #records-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 11. Desktop layout */
+@media (min-width: 900px) {
+    #records-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    header {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+}
