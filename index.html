@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Local waste collection information
+          for Madhyapur Thimi Municipality.">
+
+    <title>Clean Madhyapur Thimi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website header -->
+    <header>
+        <h1>Clean Madhyapur Thimi</h1>
+        <p>Building a cleaner and healthier community</p>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Collection Services</a>
+        <a href="#report">Report</a>
+    </nav>
+
+    <!-- Main content -->
+    <main id="home">
+
+        <!-- Introduction -->
+        <section id="about">
+            <h2>About Our Project</h2>
+
+            <p>
+                This project focuses on waste collection
+                services in Madhyapur Thimi Municipality.
+
+                It supports Sustainable Development Goal 11:
+                Sustainable Cities and Communities.
+            </p>
+        </section>
+
+        <!-- Search and filters -->
+        <section id="services">
+            <h2>Local Waste Collection Services</h2>
+
+            <label for="search">Search by area:</label>
+            <input
+                type="search"
+                id="search"
+                placeholder="Enter locality name"
+            >
+
+            <label for="category">Filter by collection type:</label>
+            <select id="category">
+                <option value="all">All types</option>
+                <option value="Door-to-door">Door-to-door</option>
+                <option value="Roadside">Roadside</option>
+            </select>
+
+            <label for="sort">Sort by frequency:</label>
+            <select id="sort">
+                <option value="ascending">Lowest first</option>
+                <option value="descending">Highest first</option>
+            </select>
+
+            <!-- Summary -->
+            <div id="summary">
+                Loading information...
+            </div>
+
+            <!-- JavaScript will create cards here -->
+            <div id="records" class="records-grid"></div>
+
+        </section>
+
+        <!-- Report form -->
+        <section id="report">
+            <h2>Report a New Collection Point</h2>
+
+            <form id="reportForm">
+
+                <label for="area">Area name:</label>
+                <input type="text" id="area"
+                       required>
+
+                <label for="ward">Ward number:</label>
+                <input type="number" id="ward"
+                       min="1" required>
+
+                <label for="frequency">
+                    Collections per week:
+                </label>
+                <input type="number" id="frequency"
+                       min="0" required>
+
+                <button type="submit">
+                    Submit Report
+                </button>
+
+            </form>
+
+            <p id="formMessage" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Clean Madhyapur Thimi |
+            SDG 11 Local Impact Project
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
