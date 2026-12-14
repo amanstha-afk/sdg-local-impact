@@ -76,17 +76,33 @@
         <h2>Report a New Collection Point</h2>
 
         <form id="reportForm">
-          <label for="area">Area name:</label>
-          <input type="text" id="area" required />
+          <label for="reportName">Collection point or service name:</label>
+          <input type="text" id="reportName" required />
 
-          <label for="ward">Ward number:</label>
-          <input type="number" id="ward" min="1" required />
+          <label for="reportArea">Area name:</label>
+          <input type="text" id="reportArea" required />
 
-          <label for="frequency"> Collections per week: </label>
-          <input type="number" id="frequency" min="0" required />
+          <label for="reportWard">Ward number:</label>
+          <input type="number" id="reportWard" min="1" required />
+
+          <label for="reportType">Collection type:</label>
+          <select id="reportType" required>
+            <option value="">Choose a type</option>
+            <option value="Composting">Composting</option>
+            <option value="Door-to-door">Door-to-door</option>
+            <option value="Roadside">Roadside</option>
+          </select>
+
+          <label for="reportFrequency">Collections per week:</label>
+          <input type="number" id="reportFrequency" min="0" required />
+
+          <label for="reportFee">Fee (NPR, if known):</label>
+          <input type="number" id="reportFee" min="0" />
 
           <button type="submit">Submit Report</button>
         </form>
+
+        <p id="formMessage" aria-live="polite"></p>
 
         <p id="formMessage" aria-live="polite"></p>
       </section>
