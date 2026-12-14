@@ -1,0 +1,18 @@
+
+{
+  "project": "Clean Madhyapur Thimi",
+  "sdg": 11,
+  "records": [
+    {
+      "id": 1,
+      "name": "Rikishi Compost Initiative",
+      "area": "Madhyapur Thimi",
+      "ward": 4,
+      "type": "Composting",
+      "frequency": null,
+      "fee": null,
+      "status": "Published research",
+      "source": "2023 university research"
+    }
+  ]
+}
