@@ -6,7 +6,7 @@
       "area": "Dakshin Barahi tole",
       "ward": 7,
       "type": "Composting",
-      "frequency": 3,
+      "frequency": 1,
       "fee": 100
     },
     {
@@ -15,7 +15,7 @@
       "area": "Ganesh Tole",
       "ward": 5,
       "type": "Door-to-door",
-      "frequency": 3,
+      "frequency": 1,
       "fee": 150
     },
     {
@@ -42,7 +42,7 @@
       "area": "Shantinagar tole",
       "ward": 10,
       "type": "Door-to-door",
-      "frequency": 4,
+      "frequency": 2,
       "fee": 150
     },
     {
@@ -51,7 +51,7 @@
       "area": "Dakshin Barahi",
       "ward": 1,
       "type": "Composting",
-      "frequency": 3,
+      "frequency": 1,
       "fee": 100
     },
     {
