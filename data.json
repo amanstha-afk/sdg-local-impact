@@ -1,18 +1,94 @@
-
 {
-  "project": "Clean Madhyapur Thimi",
-  "sdg": 11,
   "records": [
     {
       "id": 1,
-      "name": "Rikishi Compost Initiative",
-      "area": "Madhyapur Thimi",
-      "ward": 4,
+      "name": "Dinesh Shrestha",
+      "area": "Dakshin Barahi tole",
+      "ward": 7,
       "type": "Composting",
-      "frequency": null,
-      "fee": null,
-      "status": "Published research",
-      "source": "2023 university research"
+      "frequency": 3,
+      "fee": 100
+    },
+    {
+      "id": 2,
+      "name": "Gita Karmacharya",
+      "area": "Ganesh Tole",
+      "ward": 5,
+      "type": "Door-to-door",
+      "frequency": 3,
+      "fee": 150
+    },
+    {
+      "id": 3,
+      "name": "Indu Shakya",
+      "area": "Shivalaya Tole",
+      "ward": 5,
+      "type": "Composting",
+      "frequency": 2,
+      "fee": 120
+    },
+    {
+      "id": 4,
+      "name": "Akshay Gurung",
+      "area": "Shiva Saraswati tole",
+      "ward": 4,
+      "type": "Roadside",
+      "frequency": 2,
+      "fee": 100
+    },
+    {
+      "id": 5,
+      "name": "Anju Thapa",
+      "area": "Shantinagar tole",
+      "ward": 10,
+      "type": "Door-to-door",
+      "frequency": 4,
+      "fee": 150
+    },
+    {
+      "id": 6,
+      "name": "Sujal Shrestha",
+      "area": "Dakshin Barahi",
+      "ward": 1,
+      "type": "Composting",
+      "frequency": 3,
+      "fee": 100
+    },
+    {
+      "id": 7,
+      "name": "Shanta Karmacharya",
+      "area": "Balkot",
+      "ward": 4,
+      "type": "Roadside",
+      "frequency": 2,
+      "fee": 100
+    },
+    {
+      "id": 8,
+      "name": "Bidur Shakya",
+      "area": "Bode",
+      "ward": 7,
+      "type": "Door-to-door",
+      "frequency": 3,
+      "fee": 180
+    },
+    {
+      "id": 9,
+      "name": "Rajmaya Gurung",
+      "area": "Dakshin Barahi",
+      "ward": 11,
+      "type": "Composting",
+      "frequency": 2,
+      "fee": 130
+    },
+    {
+      "id": 10,
+      "name": "Jivan Thapa",
+      "area": "Lokanthali",
+      "ward": 3,
+      "type": "Roadside",
+      "frequency": 1,
+      "fee": 100
     }
   ]
 }

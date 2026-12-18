@@ -103,7 +103,6 @@ const displayRecords = (records) => {
             <p><strong>Fee:</strong>
                 ${record.fee ?? "Not available"}
             </p>
-            <p><strong>Status:</strong> ${record.status}</p>
             <button
                 class="favorite-button"
                 data-id="${record.id}"
@@ -175,7 +174,6 @@ reportForm.addEventListener("submit", (event) => {
     type,
     frequency,
     fee,
-    status: "Community submission - unverified",
     source: "Website report form",
   };
 
